@@ -1,0 +1,9 @@
+{
+  "name": "Stillness — Meditation & Mindfulness",
+  "short_name": "Stillness",
+  "description": "A serene frosted-glass meditation coach with guided breathing, voice cues, and ambient soundscapes.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#64d2c6"
+}
